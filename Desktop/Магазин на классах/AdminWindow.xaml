@@ -1,0 +1,46 @@
+﻿<Window x:Class="Магазин_на_классах.AdminWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Магазин_на_классах"
+        mc:Ignorable="d"
+        Title="AdminWindow" Height="400" Width="800">
+    <Grid>
+        <DataGrid x:Name="DataGridUser" AutoGenerateColumns="False" HorizontalAlignment="Left" Height="155" Margin="460,153,0,0" VerticalAlignment="Top" Width="300" d:ItemsSource="{d:SampleData ItemCount=5}" >
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="ID" Binding="{Binding UserID}"/>
+                <DataGridTextColumn Header="Пользователь" Binding="{Binding UserLogin}"/>
+                <DataGridTextColumn Header="Пароль" Binding="{Binding Password}"/>
+                <DataGridTextColumn Header="Админ" Binding="{Binding IsAdmin}"/>
+                <DataGridTextColumn Header="Баланс" Binding="{Binding Balance}"/>
+
+            </DataGrid.Columns>
+        </DataGrid>
+        <DataGrid x:Name="DataGridShop" AutoGenerateColumns="False" HorizontalAlignment="Left" Height="155" Margin="40,153,0,0" VerticalAlignment="Top" Width="300" d:ItemsSource="{d:SampleData ItemCount=5}">
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="ID" Binding="{Binding id}"/>
+                <DataGridTextColumn Header="Название" Binding="{Binding name}"/>
+                <DataGridTextColumn Header="Цена" Binding="{Binding price}"/>
+
+            </DataGrid.Columns>
+        </DataGrid>
+        <Button x:Name="AddUser" Content="Добавить Пользователя" HorizontalAlignment="Left" Height="78" Margin="586,36,0,0" VerticalAlignment="Top" Width="174" Click="AddUser_Click"/>
+        <TextBox x:Name="UserName" HorizontalAlignment="Left" Height="23" Margin="460,10,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="121"/>
+        <TextBox x:Name="UserPass" HorizontalAlignment="Left" Height="23" Margin="460,43,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="121"/>
+        <ComboBox x:Name="IsAdmin" HorizontalAlignment="Left" Height="22" Margin="460,92,0,0" VerticalAlignment="Top" Width="121">
+            <ComboBoxItem>Админ</ComboBoxItem>
+            <ComboBoxItem>Пользователь</ComboBoxItem>
+        </ComboBox>
+
+        <Button x:Name="AddItem" Content="Добавить Предмет" HorizontalAlignment="Left" Height="78" Margin="166,36,0,0" VerticalAlignment="Top" Width="174" Click="AddItem_Click"/>
+        <!--<TextBox x:Name="ItemId" HorizontalAlignment="Left" Height="22" Margin="42,36,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="121"/>-->
+        <TextBox x:Name="ItemName" HorizontalAlignment="Left" Height="35" Margin="40,37,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="121"/>
+        <TextBox x:Name="ItemPrice" HorizontalAlignment="Left" Height="35" Margin="40,79,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="121"/>
+        <Button x:Name="Back" Content="Назад" HorizontalAlignment="Center" Height="52" Margin="0,322,0,0" VerticalAlignment="Top" Width="110" Click="Back_Click"/>
+        <TextBox x:Name="BalanceTx" HorizontalAlignment="Left" Height="23" Margin="460,69,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="121"/>
+
+
+
+    </Grid>
+</Window>
