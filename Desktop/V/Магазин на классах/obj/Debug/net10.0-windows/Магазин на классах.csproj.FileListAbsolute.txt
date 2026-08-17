@@ -1,0 +1,24 @@
+C:\Users\Илья\source\repos\Магазин на классах\Магазин на классах\bin\Debug\net10.0-windows\Магазин на классах.exe
+C:\Users\Илья\source\repos\Магазин на классах\Магазин на классах\bin\Debug\net10.0-windows\Магазин на классах.deps.json
+C:\Users\Илья\source\repos\Магазин на классах\Магазин на классах\bin\Debug\net10.0-windows\Магазин на классах.runtimeconfig.json
+C:\Users\Илья\source\repos\Магазин на классах\Магазин на классах\bin\Debug\net10.0-windows\Магазин на классах.dll
+C:\Users\Илья\source\repos\Магазин на классах\Магазин на классах\bin\Debug\net10.0-windows\Магазин на классах.pdb
+C:\Users\Илья\source\repos\Магазин на классах\Магазин на классах\obj\Debug\net10.0-windows\AdminWindow.g.cs
+C:\Users\Илья\source\repos\Магазин на классах\Магазин на классах\obj\Debug\net10.0-windows\ItemShop.g.cs
+C:\Users\Илья\source\repos\Магазин на классах\Магазин на классах\obj\Debug\net10.0-windows\MainWindow.g.cs
+C:\Users\Илья\source\repos\Магазин на классах\Магазин на классах\obj\Debug\net10.0-windows\App.g.cs
+C:\Users\Илья\source\repos\Магазин на классах\Магазин на классах\obj\Debug\net10.0-windows\Магазин на классах_MarkupCompile.cache
+C:\Users\Илья\source\repos\Магазин на классах\Магазин на классах\obj\Debug\net10.0-windows\Магазин на классах_MarkupCompile.lref
+C:\Users\Илья\source\repos\Магазин на классах\Магазин на классах\obj\Debug\net10.0-windows\AdminWindow.baml
+C:\Users\Илья\source\repos\Магазин на классах\Магазин на классах\obj\Debug\net10.0-windows\ItemShop.baml
+C:\Users\Илья\source\repos\Магазин на классах\Магазин на классах\obj\Debug\net10.0-windows\MainWindow.baml
+C:\Users\Илья\source\repos\Магазин на классах\Магазин на классах\obj\Debug\net10.0-windows\Магазин на классах.g.resources
+C:\Users\Илья\source\repos\Магазин на классах\Магазин на классах\obj\Debug\net10.0-windows\Магазин на классах.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Илья\source\repos\Магазин на классах\Магазин на классах\obj\Debug\net10.0-windows\Магазин на классах.AssemblyInfoInputs.cache
+C:\Users\Илья\source\repos\Магазин на классах\Магазин на классах\obj\Debug\net10.0-windows\Магазин на классах.AssemblyInfo.cs
+C:\Users\Илья\source\repos\Магазин на классах\Магазин на классах\obj\Debug\net10.0-windows\Магазин на классах.csproj.CoreCompileInputs.cache
+C:\Users\Илья\source\repos\Магазин на классах\Магазин на классах\obj\Debug\net10.0-windows\Магазин на классах.dll
+C:\Users\Илья\source\repos\Магазин на классах\Магазин на классах\obj\Debug\net10.0-windows\refint\Магазин на классах.dll
+C:\Users\Илья\source\repos\Магазин на классах\Магазин на классах\obj\Debug\net10.0-windows\Магазин на классах.pdb
+C:\Users\Илья\source\repos\Магазин на классах\Магазин на классах\obj\Debug\net10.0-windows\Магазин на классах.genruntimeconfig.cache
+C:\Users\Илья\source\repos\Магазин на классах\Магазин на классах\obj\Debug\net10.0-windows\ref\Магазин на классах.dll
